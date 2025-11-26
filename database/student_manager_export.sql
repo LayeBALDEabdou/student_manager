@@ -96,17 +96,21 @@ CREATE TABLE `filieres` (
   `created_at` timestamp NULL DEFAULT NULL,
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 LOCK TABLES `filieres` WRITE;
 /*!40000 ALTER TABLE `filieres` DISABLE KEYS */;
 INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (1,'Licence Informatique','2025-11-26 17:35:07','2025-11-26 17:35:07');
-INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (2,'Licence Mathematique Informatique','2025-11-26 17:35:23','2025-11-26 17:35:23');
 INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (3,'Licence Science de l\'eau','2025-11-26 17:35:39','2025-11-26 17:35:39');
 INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (4,'Master GL','2025-11-26 17:35:49','2025-11-26 17:35:49');
 INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (5,'Master MIGE','2025-11-26 17:36:00','2025-11-26 17:36:00');
 INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (6,'Master IA et Smart TECH','2025-11-26 17:36:12','2025-11-26 17:36:12');
+INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (7,'Master Mathematique','2025-11-26 18:30:27','2025-11-26 18:30:27');
+INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (8,'Master physique','2025-11-26 18:30:40','2025-11-26 18:30:40');
+INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (9,'GEII','2025-11-26 23:27:50','2025-11-26 23:27:50');
+INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (10,'Genie civil','2025-11-26 23:28:04','2025-11-26 23:28:04');
+INSERT INTO `filieres` (`id`, `nom`, `created_at`, `updated_at`) VALUES (11,'Informatque indistruelle','2025-11-26 23:28:28','2025-11-26 23:28:28');
 /*!40000 ALTER TABLE `filieres` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `job_batches`;
@@ -204,7 +208,8 @@ CREATE TABLE `sessions` (
 
 LOCK TABLES `sessions` WRITE;
 /*!40000 ALTER TABLE `sessions` DISABLE KEYS */;
-INSERT INTO `sessions` (`id`, `user_id`, `ip_address`, `user_agent`, `payload`, `last_activity`) VALUES ('36aFmhv0wHidbWsGFwT8GUrd7AekjvVHigc7xSZE',NULL,'127.0.0.1','Mozilla/5.0 (X11; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0','YTozOntzOjY6Il90b2tlbiI7czo0MDoiTXFzSlpiQ0VlQVBZQlNMNk8wakxZODlrbkNQQW5qOGtDRldRSXpUQSI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzE6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMS9ldHVkaWFudHMiO3M6NToicm91dGUiO3M6MTU6ImV0dWRpYW50cy5pbmRleCI7fXM6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fX0=',1764179529);
+INSERT INTO `sessions` (`id`, `user_id`, `ip_address`, `user_agent`, `payload`, `last_activity`) VALUES ('36aFmhv0wHidbWsGFwT8GUrd7AekjvVHigc7xSZE',NULL,'127.0.0.1','Mozilla/5.0 (X11; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0','YTozOntzOjY6Il90b2tlbiI7czo0MDoiTXFzSlpiQ0VlQVBZQlNMNk8wakxZODlrbkNQQW5qOGtDRldRSXpUQSI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzE6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMS9ldHVkaWFudHMiO3M6NToicm91dGUiO3M6MTU6ImV0dWRpYW50cy5pbmRleCI7fXM6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fX0=',1764182752);
+INSERT INTO `sessions` (`id`, `user_id`, `ip_address`, `user_agent`, `payload`, `last_activity`) VALUES ('SUj8DZvIuwiyE1Myn48wSs5hJuB1t9m0qw62zxDS',NULL,'127.0.0.1','Mozilla/5.0 (X11; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0','YTozOntzOjY6Il90b2tlbiI7czo0MDoiaVdBaElqZjdGUkFYeEVFYVVZYVFla0MwQmg4S1pqdW5HUzRqUTJ4USI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzE6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMS9ldHVkaWFudHMiO3M6NToicm91dGUiO3M6MTU6ImV0dWRpYW50cy5pbmRleCI7fXM6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fX0=',1764199942);
 /*!40000 ALTER TABLE `sessions` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `users`;
